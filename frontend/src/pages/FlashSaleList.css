@@ -1,0 +1,32 @@
+.flash-sale-list {
+  padding: 1rem;
+  width: 80%;
+}
+
+.flash-sale-list h2 {
+  margin-bottom: 1rem;
+}
+
+.flash-sale-list .message {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.flash-sale-list .message-success {
+  background: #d4edda;
+  color: #155724;
+}
+
+.flash-sale-list .message-error {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  padding: 0;
+  margin: 0;
+}
